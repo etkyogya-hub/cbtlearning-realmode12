@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>REAL MODE 12 — 3D PHONE TIKTOK FRAME</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Inter,Arial,Helvetica,sans-serif;
+  color:#fff;
+}
+
+/* ===== TIKTOK FRAME ===== */
+.tiktok-frame{
+  width:420px;
+  height:760px;
+  border:2px dashed rgba(255,255,255,.08);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+/* ===== 3D PHONE ===== */
+.phone-3d{
+  width:360px;
+  height:640px;
+  background:linear-gradient(145deg,#020202,#0a0a0a);
+  border-radius:32px;
+  border:4px solid #1e90ff;
+  box-shadow:
+    0 0 60px rgba(30,144,255,.7),
+    12px 12px 30px rgba(0,0,0,.8);
+  transform:perspective(900px) rotateY(-8deg) rotateX(4deg);
+  position:relative;
+  overflow:hidden;
+}
+
+/* SIDE GLOW */
+.phone-3d::before{
+  content:"";
+  position:absolute;
+  inset:-8px;
+  border-radius:36px;
+  border:2px solid rgba(30,144,255,.35);
+  filter:blur(6px);
+}
+
+/* ===== SCREEN ===== */
+.screen{
+  position:absolute;
+  inset:12px;
+  background:#050505;
+  border-radius:24px;
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+}
+
+/* TOP BAR */
+.top{
+  display:flex;
+  justify-content:space-between;
+  font-size:13px;
+  opacity:.9;
+}
+.brand{color:#1e90ff;font-weight:800}
+.mode{font-weight:600}
+
+/* PROGRESS */
+.progress{
+  width:100%;
+  height:6px;
+  background:#111;
+  border-radius:4px;
+  margin:10px 0 14px;
+  overflow:hidden;
+}
+.progress div{
+  height:100%;
+  width:40%;
+  background:#1e90ff;
+}
+
+/* CONTENT */
+.question{
+  font-size:18px;
+  line-height:1.35;
+  margin-bottom:14px;
+}
+.option{
+  border:1px solid #333;
+  padding:12px;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+.correct{border-color:#00ff99;color:#00ff99}
+.wrong{border-color:#ff4444;color:#ff4444}
+
+/* RATIONALE PREVIEW */
+.rationale{
+  margin-top:auto;
+  font-size:13px;
+  border-top:1px solid #1e90ff;
+  padding-top:10px;
+}
+.lock{
+  margin-top:6px;
+  padding:8px;
+  border:1px dashed #1e90ff;
+  border-radius:10px;
+  background:#060606;
+  font-size:12px;
+  opacity:.9;
+}
+
+/* TIKTOK UI HINT */
+.tt-ui{
+  position:absolute;
+  right:-34px;
+  top:120px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  opacity:.85;
+}
+.tt-ui div{
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  background:#111;
+  border:1px solid #333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="tiktok-frame">
+
+  <div class="phone-3d">
+    <div class="screen">
+
+      <div class="top">
+        <div class="brand">CBT•SNBT</div>
+        <div class="mode">REAL PRODUCT</div>
+      </div>
+
+      <div class="progress"><div></div></div>
+
+      <div class="question">
+        Jika 3/4 dari suatu bilangan adalah 48, berapakah 5/6 dari bilangan tersebut?
+      </div>
+
+      <div class="option correct">A. 40</div>
+      <div class="option wrong">B. 50</div>
+      <div class="option">C. 60</div>
+      <div class="option">D. 64</div>
+
+      <div class="rationale">
+        <b>Rationale Engine (Preview)</b><br>
+        1. Domain: Numerik<br>
+        2. Kompetensi: Pecahan<br>
+        3. Penalaran: Balik ke nilai total<br>
+        <div class="lock">
+          🔒 Audit meta, kalibrasi keyakinan,<br>
+          dan insight kunci tersedia di versi lengkap
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TikTok UI Hints -->
+  <div class="tt-ui">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+</div>
+
+</body>
+</html>
